@@ -1,0 +1,4 @@
+interface:
+  display_name: "PageIndex Retrieve"
+  short_description: "基于 PageIndex 的本地预筛 + 原生模型推理"
+  default_prompt: "先检查 tree 是否存在，不存在则运行 pageindex_build.py；然后运行 pageindex_search.py 做本地预筛；最后由原生模型仅基于 hits 生成 evidence blocks 与命令。"
